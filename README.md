@@ -269,9 +269,13 @@ kind delete cluster
 - Dockerized application
 - Production-style deployment workflow
 
+
 ---
 
 # 👨‍💻 Author
 
 **Hanzala Israr**  
-BS Computer Science
+
+  ---
+  <img width="1856" height="1102" alt="image" src="https://github.com/user-attachments/assets/6fe1f271-06eb-492c-9569-1bcc08a62120" />
+
